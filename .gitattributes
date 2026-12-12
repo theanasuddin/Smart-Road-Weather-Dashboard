@@ -1,0 +1,2 @@
+# Generated test coverage reports: keep them out of GitHub's language statistics
+UI/dashboard/coverage/** linguist-generated
